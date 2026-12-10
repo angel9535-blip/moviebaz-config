@@ -1,8 +1,0 @@
-{
-  "deviceId": "OQecUfZ53aNzPAnX36ziNB3T2gTbpHfjNTQuRv8PjW0",
-  "publicKey": "{\"alg\":\"RS256\",\"e\":\"AQAB\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"RSA\",\"n\":\"r27VgWLtUF8LuLC1jVi1BiKDWslGBglcSeWBsznv2PWGTnJhem7Pe20HldF_84lpteKmR8q6W1ab7bXLQV0Svbjs9FBPBsrl0iFoHyhCBYEbOl2Zy64e7B3KV2XESLBjKOMq0kwbyVsfrTutV_uDNz853aM26y3DYf7exC6EecDYZvlny9RNEF0kR4FukDNmsIw9OIZ0XVjJO4lD5AFS-Atn0J4pNz_FgHwQ3sOixgk3sK7OLIOf0ypDsGPQ9fJXrDjmJp_VOHjXnY_sfYVECMPK0S7v_MPvZ-M2vQPO-xQIfgGx_v9n5OtpKl_kRybWklZ_NOnVSBlr1uDNlBVMVQ\",\"use\":\"sig\"}",
-  "customerName": "کافینت اطمینان ایوب",
-  "status": "pending",
-  "createdAt": "2026-12-10T13:59:59.224Z",
-  "updatedAt": "2026-12-10T13:59:59.224Z"
-}
