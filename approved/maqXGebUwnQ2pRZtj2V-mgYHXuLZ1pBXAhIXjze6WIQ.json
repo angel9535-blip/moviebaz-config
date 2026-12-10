@@ -1,0 +1,13 @@
+{
+    "payload":  {
+                    "version":  1,
+                    "deviceId":  "maqXGebUwnQ2pRZtj2V-mgYHXuLZ1pBXAhIXjze6WIQ",
+                    "devicePublicKey":  "{\"alg\":\"RS256\",\"e\":\"AQAB\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"RSA\",\"n\":\"uFZFE0Q-OA_Uku8zcHT33VJ4pvpUiW2MplqaFGKhj2d7UU-c3Vedrjt8TKrXIPctuO7Kml6ws7rhm_VXXyTVmU3hs1Ge_-5fuxSqT7WGjWXlVsY2y27cYk3tc7YgYwJW8laKuVSK-veYdJ-xzsFIc2eDs08FM1YydCNFICcdUbJrf9JSPeNd89TuocTxM9hmFdV8vXy33u5A4sq1nKKokSMCTNxrYX6owouafkKg0EMDfbZ3SqEv5mv2GBBu7eSIhBGa9omm6jIAItxAaDL_J22DcsV-WBM9VCZdVoF6X4VTpdXaN10qdAe3-scJh7WXHZJanOtZXQBLK23vEf-R3w\",\"use\":\"sig\"}",
+                    "customerName":  "کافی نت اطمینان | ایوب",
+                    "licenseId":  "f77d7bf6-c21e-4341-b3f5-7084352a1e08",
+                    "issuedAt":  "2026-12-10T09:00:16.9348962Z",
+                    "product":  "MovieBaz"
+                },
+    "signature":  "vcZ8H_9wxfgQKpCI6OTzpS4wBWABNxLhKA_xKj2OXTgChhHwuBIfHaZonHnnhMfmXsmOsLSgoXiCSQooYIIRbWSUdzqHaIxEmXjeZ6cm_96Lv_hTb1PR0I-VvYrdqNl8PcceiNPc3fBJm1-LgNkYwZlHk534lniLydbuC86ESZEAFJOKOTpp4ckXbkGulhMUkDK78tr6Gvq5WOvkjWpoJmwN0Z-qGhCIB4vRsLxnk9Gl590rWYjIEoCLidYp3hoA7JZWqEuFS8fl2SyMwb7r2kti65rbwNM9Q8aTi_mXL_OQ-1zAB-BxIUH9UGzmOeOpi11JCfmsTmBR16EbE6A06bxg1tNp8A4hGUsIpef2OjpyvOOegGN_vxhYhUBK9c1WfJlaCtf35U-8hkK1iq5LccwEx1iBr9LJ9VwkMxPnmNeY54UOjvuNLcsYn_u4dz5L8C9M_hk_kcK6JuCF8Gmkl4WALsP1_4YCatAiYcFn8sQfNEiQjTHcRTuLB_-xqFhO",
+    "algorithm":  "RS256"
+}
