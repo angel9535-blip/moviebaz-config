@@ -1,8 +1,0 @@
-{
-  "deviceId": "BjWeZx-GSW0QzVaDZjHqhEihASkb7jT3nBDajGeTmnM",
-  "publicKey": "{\"alg\":\"RS256\",\"e\":\"AQAB\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"RSA\",\"n\":\"usjmHUokczNBfoI3d5lQR-JIbxUWY0gcLNlhsDBg6cz40h0W0nszkUoQiGmtbme2JXQpKzNQsgAPh6lCDllkAPjS3JjZli_SZnKfWlBmzbIna3v6dzgZdngKuMXJJs_xaR8DwDHHcevPbUWXFTQNfPicTsj0iUn7MgOYxaHmfTA6Ei3di4v5j91rTXDi1gBAa78hiBdyfmwGdT2i8Cdbd40Bj_-z1z1eaxJKY8eQaRl4XAJAFEDhvGQxDTGFZagBMQF4LlfqN0G2H5QUSBrILRHF7l94apPYYEBw5-xRbIiSkjd6R-zpcNeYdI05pM4CAo339fvodJ5MTCn_6hrJCQ\",\"use\":\"sig\"}",
-  "customerName": "جدید",
-  "status": "pending",
-  "createdAt": "2026-12-17T19:50:57.705Z",
-  "updatedAt": "2026-12-17T19:50:57.705Z"
-}
