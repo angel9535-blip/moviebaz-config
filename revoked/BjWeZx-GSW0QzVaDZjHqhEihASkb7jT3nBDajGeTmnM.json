@@ -1,0 +1,13 @@
+{
+    "payload":  {
+                    "version":  1,
+                    "deviceId":  "BjWeZx-GSW0QzVaDZjHqhEihASkb7jT3nBDajGeTmnM",
+                    "devicePublicKey":  "{\"alg\":\"RS256\",\"e\":\"AQAB\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"RSA\",\"n\":\"usjmHUokczNBfoI3d5lQR-JIbxUWY0gcLNlhsDBg6cz40h0W0nszkUoQiGmtbme2JXQpKzNQsgAPh6lCDllkAPjS3JjZli_SZnKfWlBmzbIna3v6dzgZdngKuMXJJs_xaR8DwDHHcevPbUWXFTQNfPicTsj0iUn7MgOYxaHmfTA6Ei3di4v5j91rTXDi1gBAa78hiBdyfmwGdT2i8Cdbd40Bj_-z1z1eaxJKY8eQaRl4XAJAFEDhvGQxDTGFZagBMQF4LlfqN0G2H5QUSBrILRHF7l94apPYYEBw5-xRbIiSkjd6R-zpcNeYdI05pM4CAo339fvodJ5MTCn_6hrJCQ\",\"use\":\"sig\"}",
+                    "customerName":  "جدید",
+                    "licenseId":  "6040138e-f9e2-43aa-ae51-8a51a98f5731",
+                    "issuedAt":  "2026-12-17T20:19:51.7603939Z",
+                    "product":  "MovieBaz"
+                },
+    "signature":  "pvyG0G7WFWUfeGof6EsS6wDB7pYGBMMFBqesI88TUcJEINzymSDMbStf04UWEch7-rhBE6NI1K9yG23Sct-usZ3q-xz_pgc4MRFoMEtDcGTYlzpxqZVWFe_AqCA7EJ_u81KJBgYgnR0IF_AJFLXu384p3dzYT0eYhvtwZ7zvVb9DLbt3palze2qk9Lkkdbyj4AU5I6MgQPHGYVFPNTHYCu-_qG0WrPxZcxNIiSMklE4BRqWRuQ10g4RH4V0WpaioHhn38o9_-hP-Txk-sbRNehzZmcn9PBXCbHhlYAb63aPzXrC0RRppOgYSRmUDu7x6vyuZPC1wZnggvXKqnHx6Gw5D4qdPzau1fa_tK3_jhfh14Cze8l0roMOhJUKELy43VC43z686H-YkTnzbJ1DEyOiFAGDW-NYAVtkXuBrXowEV18CHhAdkqWhbBpQ0aPyJl3AnQ-obG8cmVr1cn2wtvhT55CuyYCQecUpjAmLlpQEYOM-Jh-d5BXoLlwtjAINl",
+    "algorithm":  "RS256"
+}
