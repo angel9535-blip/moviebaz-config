@@ -1,0 +1,8 @@
+{
+  "deviceId": "o4WbibsjzcxzMQeByMd4pqQCO8dAi5NvlUVWucQf4nw",
+  "publicKey": "{\"alg\":\"RS256\",\"e\":\"AQAB\",\"ext\":true,\"key_ops\":[\"verify\"],\"kty\":\"RSA\",\"n\":\"4LRDQ91cYx1ad2O9J8cy4la3wfPSA3ZCYa0I9K-9clxyDnV3h4KHgqWRSYY8EtUJGJ79ZVX4UuRlZAUZpA6lesu2Hhjin7wOAoDEPFGVmNYqxB9PyPkYxTpKgK8S8rA0eRTE46OWaNWM7Jpl_wiB70TIj6J0oOJvtc_fNyRhcCYb2XtSobBYfvM69_t3yb0W2eQ7EHWakKoYxeS6PKV9Pdn33ShNm2s3fv-hnantXhpMa5HmQxczfwg4G4riWRo86ooRyxj6vPh5KGJonDl_H_iBFWdi5SDBcjJehv9lq0O1rmYPZU87Q_nrpSGnLUnv2YAOnY8MhVTqHUpCvoExRQ\",\"use\":\"sig\"}",
+  "customerName": "تست نرم افزار",
+  "status": "pending",
+  "createdAt": "2026-12-18T18:25:38.271Z",
+  "updatedAt": "2026-12-18T18:25:38.271Z"
+}
